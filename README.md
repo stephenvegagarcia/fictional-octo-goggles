@@ -1,0 +1,2 @@
+# fictional-octo-goggles
+[![Codacy Badge](https://api.codacy.com/project/badge/Grade/d5fe93a25511424a8b81319a2cd0c78d)](https://app.codacy.com/gh/stephenvegagarcia/fictional-octo-goggles?utm_source=github.com&utm_medium=referral&utm_content=stephenvegagarcia/fictional-octo-goggles&utm_campaign=Badge_Grade)
